@@ -13,7 +13,7 @@ modular CPU RTL.
 | `multicycle_optimized.v` | Predecode and OR selection |
 
 Configurations are fixed in the individual sources. The optimized files
-derive from `OPTIMIZED_multicycle`; the unoptimized file derives from
+derive from `uart_version`; the unoptimized file derives from
 `CURRENT_multicycle`. The decoder still treats RV32M as unsupported. These
 are synthesis inputs, not placed-and-routed designs or measured improvements.
 

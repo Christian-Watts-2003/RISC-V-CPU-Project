@@ -1,0 +1,15 @@
+# Pin locations and I/O standards correspond to the ZedBoard master XDC.
+set_property -dict {PACKAGE_PIN Y9 IOSTANDARD LVCMOS33} [get_ports clk]
+set_property -dict {PACKAGE_PIN P16 IOSTANDARD LVCMOS18} [get_ports reset]
+set_property -dict {PACKAGE_PIN T22 IOSTANDARD LVCMOS33} [get_ports {observe[0]}]
+set_property -dict {PACKAGE_PIN T21 IOSTANDARD LVCMOS33} [get_ports {observe[1]}]
+set_property -dict {PACKAGE_PIN U22 IOSTANDARD LVCMOS33} [get_ports {observe[2]}]
+set_property -dict {PACKAGE_PIN U21 IOSTANDARD LVCMOS33} [get_ports {observe[3]}]
+set_property -dict {PACKAGE_PIN V22 IOSTANDARD LVCMOS33} [get_ports {observe[4]}]
+set_property -dict {PACKAGE_PIN W22 IOSTANDARD LVCMOS33} [get_ports {observe[5]}]
+set_property -dict {PACKAGE_PIN U19 IOSTANDARD LVCMOS33} [get_ports {observe[6]}]
+set_property -dict {PACKAGE_PIN U14 IOSTANDARD LVCMOS33} [get_ports {observe[7]}]
+
+create_clock -name sys_clk -period 10.000 [get_ports clk]
+set_false_path -from [get_ports reset]
+set_false_path -to [get_ports {observe[*]}]

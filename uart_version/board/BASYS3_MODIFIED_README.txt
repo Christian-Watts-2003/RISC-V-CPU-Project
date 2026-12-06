@@ -69,7 +69,7 @@ ready. See ../docs/core.md for the core's enable-qualified handshake.
 
 Vivado ROM warning: add the HEX file to the project and set the top-level
 IMEM_FILE parameter to its absolute path, for example
-"C:/Users/watts/RISC-V-CPU-PROJECT/OPTIMIZED_multicycle/sim/test_programs/basys3_rv32i_edgecase.hex".
+"C:/Users/watts/RISC-V-CPU-PROJECT/uart_version/sim/test_programs/basys3_rv32i_edgecase.hex".
 The path must exist on the host. Rerun synthesis and verify that the
 readmem warning is gone; an unread ROM is not a valid CPU test.
 
