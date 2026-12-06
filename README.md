@@ -9,7 +9,8 @@ report is not in this repository.
 | Directory | Purpose |
 |---|---|
 | [CURRENT_multicycle](CURRENT_multicycle/docs/core.md) | Current multi-cycle RV32I core, testbench, and Basys3 trace wrapper. |
-| [OPTIMIZED_multicycle](OPTIMIZED_multicycle/docs/core.md) | Independent RV32I predecode and OR-selection experiment with switchable configurations. |
+| [uart_version](uart_version/docs/core.md) | RV32I optimization experiment with the original UART trace and performance wrapper. |
+| [basys3_Zedboard_comparison](basys3_Zedboard_comparison/README.md) | UART-free four-configuration FPGA comparison for Basys3 and ZedBoard. |
 | [innovus/multicycle](innovus/multicycle/README.md) | Standalone CPU-only Verilog sources for four multicycle ASIC comparisons. |
 | [multicycle_MULDIV](multicycle_MULDIV/docs/core.md) | Independent copy of the current core with the existing MulDiv source retained for future integration; RV32M is not enabled. |
 | [multicycle_MULDIV_test](multicycle_MULDIV_test/docs/core.md) | Separate experimental RV32M integration with a directed testbench and Basys3 synthesis top. |

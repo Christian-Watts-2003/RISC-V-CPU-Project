@@ -26,7 +26,7 @@ def shared_parts():
     parts = []
     for name in PARTS:
         baseline = (ROOT / "CURRENT_multicycle" / "rtl" / f"{name}.sv").read_text()
-        experiment = (ROOT / "OPTIMIZED_multicycle" / "rtl" / f"{name}.sv").read_text()
+        experiment = (ROOT / "uart_version" / "rtl" / f"{name}.sv").read_text()
         if baseline != experiment:
             raise ValueError(f"Shared RTL differs between projects: {name}")
         if name == "regfile":
@@ -58,7 +58,7 @@ def generate(label, config, parts):
         core = replace_once(core, "    reg alu_src_reg;\n", "",
                             "late ALU source declaration")
     else:
-        core = (ROOT / "OPTIMIZED_multicycle" / "rtl" / "rv32i_multicycle.sv").read_text()
+        core = (ROOT / "uart_version" / "rtl" / "rv32i_multicycle.sv").read_text()
         core = replace_once(
             core,
             "module rv32i_multicycle #(\n"
